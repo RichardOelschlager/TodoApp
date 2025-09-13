@@ -1,5 +1,3 @@
-import com.todoapp.AppUser;
-import com.todoapp.data.AppUserDAO;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -7,7 +5,7 @@ import java.util.Objects;
 import java.util.Optional;
 
 public class AppUserDAOCollection implements AppUserDAO {
-    private Collection<AppUser> appUsers;
+    private final Collection<AppUser> appUsers;
 
     public AppUserDAOCollection() {
         this.appUsers = new ArrayList<>();
